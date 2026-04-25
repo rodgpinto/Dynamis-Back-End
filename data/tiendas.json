@@ -1,0 +1,32 @@
+[
+  {
+    "id": "aaaa1111-bb22-cc33-dd44-ee55ff667788",
+    "nombre": "Electro Palermo",
+    "dominio": "www.electropalermo.com.ar",
+    "comercioId": "11111111-a1b2-c3d4-e5f6-1234567890ab",
+    "estado": "Activa",
+    "createdAt": "2024-03-02T11:00:00.000Z"
+  },
+  {
+    "id": "bbbb2222-bb22-cc33-dd44-ee55ff667788",
+    "nombre": "Electro Belgrano Outlet",
+    "dominio": "outlet.electrostore.com.ar",
+    "comercioId": "11111111-a1b2-c3d4-e5f6-1234567890ab",
+    "estado": "Inactiva",
+    "createdAt": "2024-03-03T10:30:00.000Z"
+  },
+  {
+    "id": "26d12315-9c33-4eaf-850e-fe65f5edb2b4",
+    "nombre": "Moda Circular Centro",
+    "dominio": "centro.modacircular.net",
+    "comercioId": "22222222-a1b2-c3d4-e5f6-1234567890ab",
+    "estado": "Activa"
+  },
+  {
+    "id": "92db0b31-9443-4534-93a6-3b323cc315d4",
+    "nombre": "Moda Circular Recoleta",
+    "dominio": "recoleta.modacircular.net",
+    "comercioId": "22222222-a1b2-c3d4-e5f6-1234567890ab",
+    "estado": "Activa"
+  }
+]

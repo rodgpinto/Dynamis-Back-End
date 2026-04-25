@@ -1,0 +1,30 @@
+[
+  {
+    "id": "11111111-a1b2-c3d4-e5f6-1234567890ab",
+    "nombre": "Electro Store CABA",
+    "cuit": "30-12345678-9",
+    "estado": "Activo",
+    "createdAt": "2024-03-01T10:00:00.000Z"
+  },
+  {
+    "id": "22222222-a1b2-c3d4-e5f6-1234567890ab",
+    "nombre": "Moda Circular S.A.",
+    "cuit": "30-87654321-1",
+    "estado": "Activo",
+    "createdAt": "2024-03-05T14:30:00.000Z"
+  },
+  {
+    "id": "33333333-a1b2-c3d4-e5f6-1234567890ab",
+    "nombre": "Gourmet Express SRL",
+    "cuit": "30-55555555-5",
+    "estado": "Inactivo",
+    "createdAt": "2024-03-10T09:15:00.000Z"
+  },
+  {
+    "id": "44444444-a1b2-c3d4-e5f6-1234567890ab",
+    "nombre": "Librería El Ateneo (Sucursal Digital)",
+    "cuit": "33-99999999-9",
+    "estado": "Activo",
+    "createdAt": "2024-03-12T16:45:00.000Z"
+  }
+]
